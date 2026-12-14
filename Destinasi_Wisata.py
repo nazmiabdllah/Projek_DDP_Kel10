@@ -88,17 +88,14 @@ if opsi == "🏠Home":
                     st.warning("Tempat wisata tidak ditemukan.")
 
     st.image("gambar/homeimage.jpg", use_container_width=True)
-
-    st.write("")
-
     st.header("Kategori")
     col4, col5, col6, col7 = st.columns(4)
-    kategori_dipilih = None
+    kategori_dipilih = True
     with col4:
         if st.button("△ Mountain", use_container_width=True):
             kategori_dipilih = "Mountain"
     with col5:
-        if st.button("🏛︎ History",width=250):
+        if st.button("🏛︎ History",use_container_width=True):
             kategori_dipilih = "History"
     with col6:
         if st.button("🏙︎ City", use_container_width=True):
