@@ -144,7 +144,7 @@ if opsi == "🏠Home":
             st.image("gambar/Eiffel.jpg", use_container_width=True)
             st.markdown("**Menara Eiffel**")
             st.caption("Mulai dari Rp 20.000.000++")
-     klik_lihat = st.button("Lihat Lainnya", use_container_width=True)
+    klik_lihat = st.button("Lihat Lainnya", use_container_width=True)
     if klik_lihat:
         pop4, pop5, pop6= st.columns(3)
 
