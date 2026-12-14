@@ -113,10 +113,11 @@ if opsi == "🏠Home":
             item for item in data_destinasi 
             if kategori_dipilih.lower() in item["kategori"].lower()
         ]
-
-        
-            else:
-                st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
+            if hasil_kategori:
+            for tempat in hasil_kategori:
+                st.image(tempat["gambar"], caption=f"{tempat["nama"]} | {tempat["rating"]}")
+        else:
+            st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
 
         st.subheader("Paling Populer")
     pop1, pop2, pop3 = st.columns(3)
