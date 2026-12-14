@@ -27,17 +27,17 @@ if opsi == "🏠Home":
         {
             "nama": "Colosseum",
             "rating": 4.8,
-            "gambar": "Colosseum.jpg",
+            "gambar": "gambar/Colosseum.jpg",
             "kategori": "History"
         },
         {
             "nama": "Gret Wall / Tembok Besar China",
             "rating": 4.8,
-            "gambar": "Gret Wall.jpg",
+            "gambar": "gambar/Gret Wall.jpg",
             "kategori": "History"
         },
         {
-            "nama": "Menara Eiffel",
+            "nama": "gambar/Menara Eiffel",
             "rating": 4.8,
             "gambar": "Eiffel.jpg",
             "kategori": "History, Others"
@@ -45,19 +45,19 @@ if opsi == "🏠Home":
         {
             "nama": "Istanbull",
             "rating": 4.8,
-            "gambar": "Istanbul.jpg",
+            "gambar": "gambar/Istanbul.jpg",
             "kategori": "City"
         },
         {
             "nama": "Sagrada Familia",
             "rating": 4.8,
-            "gambar": "Sagrada.jpg",
+            "gambar": "gambar/Sagrada.jpg",
             "kategori": "History, Others"
         },
         {
             "nama":"Brandenburg Gate",
             "rating": 4.7,
-            "gambar": "Brandenburg Gate.jpg",
+            "gambar": "gambar/Brandenburg Gate.jpg",
             "kategori": "History"
         }
     ]
