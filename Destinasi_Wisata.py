@@ -745,6 +745,7 @@ elif opsi == "🏛️Budaya & Kuliner":
     st.write("Kenali budaya dan makanan khas dunia.")
     DATA_NEGARA = {
         "Perancis": {
+            "bendera": "🇫🇷",
             "mata_uang": "EUR",
             "budaya": [
                 "Seni dan museum, misalnya Museum Louvre di Paris",
@@ -752,12 +753,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Hari Bastille (14 Juli) sebagai hari nasional",
             ],
             "kuliner": {
-                "Croissant": ("Roti berlapis yang renyah dan bermentega.", 1.5),
-                "Ratatouille": ("Tumisan sayur khas Provence.", 15),
-                "Crème brûlée": ("Puding krim dengan lapisan gula karamel.", 8),
+                "Croissant": (
+                    "Roti berlapis yang renyah dan bermentega.",
+                    1.5,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/2018_01_Croissant_IMG_0685.JPG/640px-2018_01_Croissant_IMG_0685.JPG",
+                ),
+                "Ratatouille": (
+                    "Tumisan sayur khas Provence.",
+                    15,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ratatouille%2C_dish_from_Nice.jpg/640px-Ratatouille%2C_dish_from_Nice.jpg",
+                ),
+                "Crème brûlée": (
+                    "Puding krim dengan lapisan gula karamel.",
+                    8,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Creme_brulee_01.jpg/640px-Creme_brulee_01.jpg",
+                ),
             },
         },
         "Spanyol": {
+            "bendera": "🇪🇸",
             "mata_uang": "EUR",
             "budaya": [
                 "Tari dan musik flamenco dari Andalusia",
@@ -765,12 +779,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Festival La Tomatina di Buñol",
             ],
             "kuliner": {
-                "Paella": ("Nasi berbumbu saffron khas Valencia.", 18),
-                "Gazpacho": ("Sup tomat dingin.", 7),
-                "Churros": ("Adonan goreng yang dicelup cokelat kental.", 5),
+                "Paella": (
+                    "Nasi berbumbu saffron khas Valencia.",
+                    18,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Paella_valenciana_MF.jpg/640px-Paella_valenciana_MF.jpg",
+                ),
+                "Gazpacho": (
+                    "Sup tomat dingin.",
+                    7,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Gazpacho_andaluz.jpg/640px-Gazpacho_andaluz.jpg",
+                ),
+                "Churros": (
+                    "Adonan goreng yang dicelup cokelat kental.",
+                    5,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Churros_con_chocolate.jpg/640px-Churros_con_chocolate.jpg",
+                ),
             },
         },
         "Amerika Serikat": {
+            "bendera": "🇺🇸",
             "mata_uang": "USD",
             "budaya": [
                 "Masyarakat multikultural dari berbagai bangsa",
@@ -778,12 +805,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Tempat lahirnya musik jazz dan blues",
             ],
             "kuliner": {
-                "Hamburger": ("Roti isi daging panggang.", 12),
-                "Barbecue": ("Daging yang diasap perlahan.", 22),
-                "Apple pie": ("Pai apel dengan kayu manis.", 6),
+                "Hamburger": (
+                    "Roti isi daging panggang.",
+                    12,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hamburger_%28black_bg%29.jpg/640px-Hamburger_%28black_bg%29.jpg",
+                ),
+                "Barbecue": (
+                    "Daging yang diasap perlahan.",
+                    22,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Texas_barbecue.jpg/640px-Texas_barbecue.jpg",
+                ),
+                "Apple pie": (
+                    "Pai apel dengan kayu manis.",
+                    6,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Apple_pie.jpg/640px-Apple_pie.jpg",
+                ),
             },
         },
         "Italia": {
+            "bendera": "🇮🇹",
             "mata_uang": "EUR",
             "budaya": [
                 "Pusat lahirnya Renaisans",
@@ -791,12 +831,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Karnaval Venesia dengan topeng khasnya",
             ],
             "kuliner": {
-                "Pizza Napoli": ("Pizza tipis dari Napoli.", 9),
-                "Pasta carbonara": ("Pasta dengan telur, keju, dan guanciale (babi).", 14),
-                "Gelato": ("Es krim khas Italia yang lembut.", 3.5),
+                "Pizza Napoli": (
+                    "Pizza tipis dari Napoli.",
+                    9,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza_Margherita_stu_spivack.jpg/640px-Pizza_Margherita_stu_spivack.jpg",
+                ),
+                "Pasta carbonara": (
+                    "Pasta dengan telur, keju, dan guanciale (babi).",
+                    14,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/640px-Espaguetis_carbonara.jpg",
+                ),
+                "Gelato": (
+                    "Es krim khas Italia yang lembut.",
+                    3.5,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gelato_in_Italy.jpg/640px-Gelato_in_Italy.jpg",
+                ),
             },
         },
         "Turki": {
+            "bendera": "🇹🇷",
             "mata_uang": "TRY",
             "budaya": [
                 "Tarian sufi (Whirling Dervishes)",
@@ -804,12 +857,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Tradisi minum teh dan kopi Turki",
             ],
             "kuliner": {
-                "Kebab": ("Daging panggang berbumbu.", 350),
-                "Baklava": ("Kue lapis berisi kacang dan sirup.", 250),
-                "Pide": ("Roti pipih berbentuk perahu dengan aneka isian.", 300),
+                "Kebab": (
+                    "Daging panggang berbumbu.",
+                    350,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Adana_kebap.jpg/640px-Adana_kebap.jpg",
+                ),
+                "Baklava": (
+                    "Kue lapis berisi kacang dan sirup.",
+                    250,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Baklava_-_Turkish_specialties.jpg/640px-Baklava_-_Turkish_specialties.jpg",
+                ),
+                "Pide": (
+                    "Roti pipih berbentuk perahu dengan aneka isian.",
+                    300,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Turkish_pide.jpg/640px-Turkish_pide.jpg",
+                ),
             },
-            },
+        },
         "Meksiko": {
+            "bendera": "🇲🇽",
             "mata_uang": "MXN",
             "budaya": [
                 "Día de los Muertos (Hari Orang Mati)",
@@ -817,12 +883,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Warisan peradaban Maya dan Aztec",
             ],
             "kuliner": {
-                "Taco": ("Tortilla berisi daging, sayur, dan salsa.", 25),
-                "Guacamole": ("Saus alpukat.", 120),
-                "Mole": ("Saus kental dari cabai dan rempah, sering memakai cokelat.", 180),
+                "Taco": (
+                    "Tortilla berisi daging, sayur, dan salsa.",
+                    25,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/640px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg",
+                ),
+                "Guacamole": (
+                    "Saus alpukat.",
+                    120,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Guacamole_and_chips.jpg/640px-Guacamole_and_chips.jpg",
+                ),
+                "Mole": (
+                    "Saus kental dari cabai dan rempah, sering memakai cokelat.",
+                    180,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Mole_poblano.jpg/640px-Mole_poblano.jpg",
+                ),
             },
         },
         "Cina": {
+            "bendera": "🇨🇳",
             "mata_uang": "CNY",
             "budaya": [
                 "Perayaan Tahun Baru Imlek",
@@ -830,12 +909,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Tradisi minum teh",
             ],
             "kuliner": {
-                "Bebek Peking": ("Bebek panggang berkulit renyah.", 200),
-                "Dim sum": ("Aneka hidangan kecil, banyak yang dikukus.", 60),
-                "Mapo tofu": ("Tahu pedas khas Sichuan.", 35),
+                "Bebek Peking": (
+                    "Bebek panggang berkulit renyah.",
+                    200,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Peking_duck_in_Beijing.jpg/640px-Peking_duck_in_Beijing.jpg",
+                ),
+                "Dim sum": (
+                    "Aneka hidangan kecil, banyak yang dikukus.",
+                    60,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Dim_sum_in_Hong_Kong.jpg/640px-Dim_sum_in_Hong_Kong.jpg",
+                ),
+                "Mapo tofu": (
+                    "Tahu pedas khas Sichuan.",
+                    35,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mapo_doufu_01.jpg/640px-Mapo_doufu_01.jpg",
+                ),
             },
         },
         "Inggris Raya": {
+            "bendera": "🇬🇧",
             "mata_uang": "GBP",
             "budaya": [
                 "Tradisi kerajaan (monarki)",
@@ -843,12 +935,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Karya sastra William Shakespeare",
             ],
             "kuliner": {
-                "Fish and chips": ("Ikan goreng tepung dengan kentang goreng.", 12),
-                "Sunday roast": ("Daging panggang yang disantap di hari Minggu.", 18),
-                "Scone": ("Kue kecil dengan krim dan selai.", 4),
+                "Fish and chips": (
+                    "Ikan goreng tepung dengan kentang goreng.",
+                    12,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/640px-Fish_and_chips_blackpool.jpg",
+                ),
+                "Sunday roast": (
+                    "Daging panggang yang disantap di hari Minggu.",
+                    18,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Sunday_roast.jpg/640px-Sunday_roast.jpg",
+                ),
+                "Scone": (
+                    "Kue kecil dengan krim dan selai.",
+                    4,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Scones_with_clotted_cream_and_jam.jpg/640px-Scones_with_clotted_cream_and_jam.jpg",
+                ),
             },
         },
         "Jerman": {
+            "bendera": "🇩🇪",
             "mata_uang": "EUR",
             "budaya": [
                 "Oktoberfest di München",
@@ -856,12 +961,25 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Musik klasik, seperti karya Bach dan Beethoven",
             ],
             "kuliner": {
-                "Bratwurst": ("Sosis panggang, umumnya dari babi.", 4.5),
-                "Pretzel": ("Roti berbentuk simpul dengan taburan garam.", 1.5),
-                "Sauerkraut": ("Kubis fermentasi yang asam.", 4),
+                "Bratwurst": (
+                    "Sosis panggang, umumnya dari babi.",
+                    4.5,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Nuremberg_bratwurst.jpg/640px-Nuremberg_bratwurst.jpg",
+                ),
+                "Pretzel": (
+                    "Roti berbentuk simpul dengan taburan garam.",
+                    1.5,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Pretzel_01.jpg/640px-Pretzel_01.jpg",
+                ),
+                "Sauerkraut": (
+                    "Kubis fermentasi yang asam.",
+                    4,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Sauerkraut.jpg/640px-Sauerkraut.jpg",
+                ),
             },
         },
         "Jepang": {
+            "bendera": "🇯🇵",
             "mata_uang": "JPY",
             "budaya": [
                 "Upacara minum teh (chanoyu)",
@@ -869,9 +987,21 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Pakaian tradisional kimono",
             ],
             "kuliner": {
-                "Sushi": ("Nasi bercuka dengan ikan atau isian lain.", 2000),
-                "Ramen": ("Mi berkuah kaldu.", 1000),
-                "Tempura": ("Makanan laut atau sayur goreng tepung.", 1500),
+                "Sushi": (
+                    "Nasi bercuka dengan ikan atau isian lain.",
+                    2000,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/640px-Sushi_platter.jpg",
+                ),
+                "Ramen": (
+                    "Mi berkuah kaldu.",
+                    1000,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Shoyu_ramen%2C_Tokyo%2C_2023-11-10.jpg/640px-Shoyu_ramen%2C_Tokyo%2C_2023-11-10.jpg",
+                ),
+                "Tempura": (
+                    "Makanan laut atau sayur goreng tepung.",
+                    1500,
+                    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Tempura_01.jpg/640px-Tempura_01.jpg",
+                ),
             },
         },
     }
@@ -887,9 +1017,15 @@ elif opsi == "🏛️Budaya & Kuliner":
         "JPY": 114.6,
     }
 
-    SIMBOL = {"EUR": "€", "USD": "US$", "TRY": "₺", "MXN": "MX$",
-              "CNY": "CN¥", "GBP": "£", "JPY": "JP¥"}
-
+    SIMBOL = {
+        "EUR": "€",
+        "USD": "US$",
+        "TRY": "₺",
+        "MXN": "MX$",
+        "CNY": "CN¥",
+        "GBP": "£",
+        "JPY": "JP¥",
+    }
 
     def format_angka(nilai):
         """Format angka gaya Indonesia: 18.402 atau 1,50"""
@@ -897,41 +1033,55 @@ elif opsi == "🏛️Budaya & Kuliner":
         teks = f"{nilai:,.{desimal}f}"
         return teks.translate(str.maketrans(",.", ".,"))
 
-
-    st.title("Budaya dan Kuliner Dunia 🌍")
+    def tampilkan_gambar_online(url, caption):
+        try:
+            st.image(url, caption=caption, use_container_width=True)
+        except Exception:
+            st.info(f"Gambar {caption} belum dapat dimuat dari internet.")
 
     list_wisata = st.selectbox(
         "Pilih negara",
-        [""] + list(DATA_NEGARA),
+        options=[""] + list(DATA_NEGARA.keys()),
+        format_func=lambda x: "-- Pilih negara --" if x == "" else f"{DATA_NEGARA[x]['bendera']} {x}",
     )
 
     if list_wisata:
         info = DATA_NEGARA[list_wisata]
-        st.header(list_wisata)
+        st.header(f"{info['bendera']} {list_wisata}")
 
         tab_budaya, tab_kuliner = st.tabs(["🎭 Budaya", "🍽️ Kuliner"])
 
         with tab_budaya:
-            for item in info["budaya"]:
-                st.markdown(f"- {item}")
+            with st.container(border=True):
+                st.subheader("Ciri & Tradisi Budaya")
+                for item in info["budaya"]:
+                    st.write(f"• {item}")
 
         with tab_kuliner:
             kode = info["mata_uang"]
             kurs = KURS_IDR[kode]
-            for nama, (deskripsi, harga) in info["kuliner"].items():
-                st.subheader(nama)
-                st.write(deskripsi)
-                rupiah = round(harga * kurs)
-                st.markdown(
-                    f"**Harga:** {SIMBOL[kode]} {format_angka(harga)} "
-                    f"≈ **Rp {format_angka(rupiah)}**"
-                )
+            daftar_kuliner = list(info["kuliner"].items())
+
+            for i in range(0, len(daftar_kuliner), 2):
+                cols = st.columns(2)
+                for j, (nama, (deskripsi, harga, url_gambar)) in enumerate(daftar_kuliner[i : i + 2]):
+                    with cols[j]:
+                        with st.container(border=True):
+                            tampilkan_gambar_online(url_gambar, nama)
+                            st.subheader(nama)
+                            st.write(deskripsi)
+                            rupiah = round(harga * kurs)
+                            st.write(
+                                f"Harga: {SIMBOL[kode]} {format_angka(harga)} "
+                                f"≈ Rp {format_angka(rupiah)}"
+                            )
+
             st.caption(
                 f"Harga adalah perkiraan per porsi. "
                 f"Kurs: 1 {kode} = Rp {format_angka(kurs)} (3 Desember 2026)."
             )
     else:
-        st.info("Silakan pilih negara untuk melihat budaya dan kulinernya.") 
+        st.info("Silakan pilih negara untuk melihat budaya dan kulinernya.")
 
 elif opsi == "ℹ️Tentang Kami":
     
