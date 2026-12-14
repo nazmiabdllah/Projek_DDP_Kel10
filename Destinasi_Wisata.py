@@ -98,7 +98,7 @@ if opsi == "🏠Home":
         if st.button("△ Mountain", use_container_width=250):
             kategori_dipilih = "Mountain"
     with col5:
-        if st.button("🏛︎ History", use_container_width=True):
+        if st.button("🏛︎ History", use_container_width=250):
             kategori_dipilih = "History"
     with col6:
         if st.button("🏙︎ City", use_container_width=True):
