@@ -115,8 +115,8 @@ if opsi == "🏠Home":
         ]
 
         
-        else:
-            st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
+            else:
+                st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
 
         st.subheader("Paling Populer")
     pop1, pop2, pop3 = st.columns(3)
