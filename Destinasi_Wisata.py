@@ -92,7 +92,7 @@ if opsi == "🏠Home":
     st.write("")
 
     st.header("Kategori")
-    col4, col5, col6, col7, col8 = st.columns(5)
+    col4, col5, col6, col7 = st.columns(4)
     kategori_dipilih = None
     with col4:
         if st.button("△ Mountain", use_container_width=True):
@@ -106,10 +106,7 @@ if opsi == "🏠Home":
     with col7:
         if st.button("❀ Nature", use_container_width=True):
             kategori_dipilih = "Nature"
-    with col8:
-        if st.button("••• Others,", use_container_width=True):
-            kategori_dipilih = "Others"
-
+            
     if kategori_dipilih:
         st.subheader(f"kategori_dipilih")
         hasil_kategori = [
