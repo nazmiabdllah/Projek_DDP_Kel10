@@ -90,7 +90,7 @@ if opsi == "🏠Home":
     st.image("gambar/homeimage.jpg", use_container_width=True)
     st.header("Kategori")
     col4, col5, col6, col7 = st.columns(4)
-    kategori_dipilih = True
+    kategori_dipilih = None
     with col4:
         if st.button("△ Mountain", use_container_width=True):
             kategori_dipilih = "Mountain"
@@ -112,7 +112,7 @@ if opsi == "🏠Home":
         ]
         if hasil_kategori:
             for tempat in hasil_kategori:
-                st.image(tempat["gambar"], caption=f"{tempat["nama"]} | {tempat["rating"]}")
+                st.image(tempat["gambar",width=250], caption=f"{tempat["nama"]} | {tempat["rating"]}")
         else:
             st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
 
