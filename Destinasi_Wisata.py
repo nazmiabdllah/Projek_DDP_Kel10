@@ -39,7 +39,7 @@ if opsi == "🏠Home":
         {
             "nama": "gambar/Menara Eiffel",
             "rating": 4.8,
-            "gambar": "Eiffel.jpg",
+            "gambar": "gambar/Eiffel.jpg",
             "kategori": "History, Others"
         },
         {
