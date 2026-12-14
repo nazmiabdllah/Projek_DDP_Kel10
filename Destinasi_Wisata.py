@@ -138,19 +138,19 @@ if opsi == "🏠Home":
             st.caption("⭐ 4.8")
             st.image("gambar/Colosseum.jpg", use_container_width=True)
             st.markdown("**Colosseum**")
-            st.caption("Mulai dari Rp 330.000")
+            st.caption("Mulai dari Rp 20.000.000++")
     with pop2:
         with st.container(border=True, height=400):
             st.caption("⭐ 4.8")
             st.image("gambar/Gret Wall.jpg", use_container_width=True)
             st.markdown("**Gret Wall/ Tembok Besar China**")
-            st.caption("Mulai dari Rp 330.000")
+            st.caption("Mulai dari Rp 25.000.000++")
     with pop3:
         with st.container(border=True, height=400):
             st.caption("⭐ 4.7")
             st.image("gambar/Eiffel.jpg", use_container_width=True)
             st.markdown("**Menara Eiffel**")
-            st.caption("Mulai dari Rp 90.000")
+            st.caption("Mulai dari Rp 20.000.000++")
 
     if klik_lihat:
         pop4, pop5, pop6= st.columns(3)
@@ -160,19 +160,19 @@ if opsi == "🏠Home":
                 st.caption("⭐ 4.8")
                 st.image("gambar/Istanbul.jpg", use_container_width=True)
                 st.markdown("**Istanbull**")
-                st.caption("Mulai dari Rp 450.000")
+                st.caption("Mulai dari Rp 23.000.000++")
         with pop5:
             with st.container(border=True, height=400):
                 st.caption("⭐ 4.8")
                 st.image("gambar/Sagrada.jpg", use_container_width=True)
                 st.markdown("**Sagrada Familia**")
-                st.caption("Mulai dari Rp 635.000")
+                st.caption("Mulai dari Rp 20.000.000++")
         with pop6:
             with st.container(border=True, height=400):
                 st.caption("⭐ 4.7")
                 st.image("gambar/Brandenburg Gate.jpg", use_container_width=True)
                 st.markdown("**Brandenburg Gate**")
-                st.caption("Mulai dari Rp 0")
+                st.caption("Mulai dari Rp 20.000.000++")
 
     with st.container(border=True):
         kol1, kol2, kol3= st.columns([1, 3, 1])
