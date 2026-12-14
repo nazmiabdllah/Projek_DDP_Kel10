@@ -123,14 +123,7 @@ if opsi == "🏠Home":
         else:
             st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
 
-    st.write()
-
-    judul_col, lainnya_col = st.columns([4, 1])
-    with judul_col:
         st.subheader("Paling Populer")
-    with lainnya_col:
-        klik_lihat = st.button("Lihat Lainnya", use_container_width=True)
-
     pop1, pop2, pop3 = st.columns(3)
 
     with pop1:
@@ -151,7 +144,7 @@ if opsi == "🏠Home":
             st.image("gambar/Eiffel.jpg", use_container_width=True)
             st.markdown("**Menara Eiffel**")
             st.caption("Mulai dari Rp 20.000.000++")
-
+     klik_lihat = st.button("Lihat Lainnya", use_container_width=True)
     if klik_lihat:
         pop4, pop5, pop6= st.columns(3)
 
