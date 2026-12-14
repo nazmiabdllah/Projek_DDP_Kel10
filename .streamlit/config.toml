@@ -1,0 +1,18 @@
+[theme]
+# Warna latar belakang utama aplikasi
+#backgroundColor = "#F7F9F7"
+
+# Warna latar belakang sidebar dan kotak input
+#secondaryBackgroundColor = "#E8EFEA"
+
+# Warna teks
+#textColor = "#2F3E46"
+
+# Warna aksen (tombol, slider, dll)
+#primaryColor = "#52796F"
+
+
+primaryColor = "#E9C46A"
+backgroundColor = "#1B263B"
+secondaryBackgroundColor = "#26354F"
+textColor = "#E0E1DD"
