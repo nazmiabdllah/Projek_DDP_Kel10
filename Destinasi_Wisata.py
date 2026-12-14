@@ -294,10 +294,10 @@ elif opsi == "🌎Destinasi Wisata":
         with info:
             st.image("gambar/grand canyon1.jpg",width=220)
         if st.button("Baca Deskripsi"):
-         teks = '''Grand Canyon adalah ngarai tebing terjal yang terletak di negara bagian Arizona, Amerika Serikat, yang terbentuk oleh
-           aliran Sungai Colorado selama jutaan tahun. Ngarai ini memiliki panjang sekitar 446 kilometer dan kedalaman lebih dari 1.800 meter,
-           menjadikannya salah satu keajaiban alam paling menakjubkan dan Situs Warisan Dunia UNESCO.'''
-        st.write_stream(mw.stream_per_huruf(teks))
+            teks = '''Grand Canyon adalah ngarai tebing terjal yang terletak di negara bagian Arizona, Amerika Serikat, yang terbentuk oleh
+            aliran Sungai Colorado selama jutaan tahun. Ngarai ini memiliki panjang sekitar 446 kilometer dan kedalaman lebih dari 1.800 meter,
+            menjadikannya salah satu keajaiban alam paling menakjubkan dan Situs Warisan Dunia UNESCO.'''
+            st.write_stream(mw.stream_per_huruf(teks))
         gam1,gam2,gam3 = st.columns(3)
         with gam1 :
             st.image("gambar/grand canyon2.jpg",caption="Siang Hari")
