@@ -88,7 +88,7 @@ if opsi == "🏠Home":
                     st.warning("Tempat wisata tidak ditemukan.")
 
     st.image("gambar/homeimage.jpg", use_container_width=True)
-    st.header("Kategori")
+    st.header("Kategori",text_alignment="center")
     col4, col5, col6, col7 = st.columns(4)
     kategori_dipilih = None
     with col4:
