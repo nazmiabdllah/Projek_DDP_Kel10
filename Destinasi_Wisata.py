@@ -113,7 +113,7 @@ if opsi == "🏠Home":
             item for item in data_destinasi 
             if kategori_dipilih.lower() in item["kategori"].lower()
         ]
-            if hasil_kategori:
+        if hasil_kategori:
             for tempat in hasil_kategori:
                 st.image(tempat["gambar"], caption=f"{tempat["nama"]} | {tempat["rating"]}")
         else:
