@@ -116,7 +116,7 @@ if opsi == "🏠Home":
 
         if hasil_kategori:
             for tempat in hasil_kategori:
-                st.image(tempat["gambar/Colosseum.jpg"], caption=f"{tempat["nama"]} | {tempat["rating"]}")
+                st.image(tempat["Colosseum.jpg"], caption=f"{tempat["nama"]} | {tempat["rating"]}")
         else:
             st.info(f"Belum ada data wisata untuk kategori {kategori_dipilih}.")
 
