@@ -743,6 +743,7 @@ elif opsi == "🌎Destinasi Wisata":
 elif opsi == "🏛️Budaya & Kuliner":
     st.title("🏛️Budaya & Kuliner")
     st.write("Kenali budaya dan makanan khas dunia.")
+
     DATA_NEGARA = {
         "Perancis": {
             "bendera": "🇫🇷",
@@ -756,17 +757,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Croissant": (
                     "Roti berlapis yang renyah dan bermentega.",
                     1.5,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/2018_01_Croissant_IMG_0685.JPG/640px-2018_01_Croissant_IMG_0685.JPG",
+                    "https://images.pexels.com/photos/2135/food-france-morning-breakfast.jpg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Ratatouille": (
                     "Tumisan sayur khas Provence.",
                     15,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ratatouille%2C_dish_from_Nice.jpg/640px-Ratatouille%2C_dish_from_Nice.jpg",
+                    "https://images.pexels.com/photos/5639411/pexels-photo-5639411.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Crème brûlée": (
                     "Puding krim dengan lapisan gula karamel.",
                     8,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Creme_brulee_01.jpg/640px-Creme_brulee_01.jpg",
+                    "https://images.pexels.com/photos/3026804/pexels-photo-3026804.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -782,17 +783,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Paella": (
                     "Nasi berbumbu saffron khas Valencia.",
                     18,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Paella_valenciana_MF.jpg/640px-Paella_valenciana_MF.jpg",
+                    "https://images.pexels.com/photos/12419160/pexels-photo-12419160.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Gazpacho": (
                     "Sup tomat dingin.",
                     7,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Gazpacho_andaluz.jpg/640px-Gazpacho_andaluz.jpg",
+                    "https://images.pexels.com/photos/539451/pexels-photo-539451.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Churros": (
                     "Adonan goreng yang dicelup cokelat kental.",
                     5,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Churros_con_chocolate.jpg/640px-Churros_con_chocolate.jpg",
+                    "https://images.pexels.com/photos/372851/pexels-photo-372851.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -808,17 +809,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Hamburger": (
                     "Roti isi daging panggang.",
                     12,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hamburger_%28black_bg%29.jpg/640px-Hamburger_%28black_bg%29.jpg",
+                    "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Barbecue": (
                     "Daging yang diasap perlahan.",
                     22,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Texas_barbecue.jpg/640px-Texas_barbecue.jpg",
+                    "https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Apple pie": (
                     "Pai apel dengan kayu manis.",
                     6,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Apple_pie.jpg/640px-Apple_pie.jpg",
+                    "https://images.pexels.com/photos/6163263/pexels-photo-6163263.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -834,17 +835,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Pizza Napoli": (
                     "Pizza tipis dari Napoli.",
                     9,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza_Margherita_stu_spivack.jpg/640px-Pizza_Margherita_stu_spivack.jpg",
+                    "https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Pasta carbonara": (
                     "Pasta dengan telur, keju, dan guanciale (babi).",
                     14,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/640px-Espaguetis_carbonara.jpg",
+                    "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Gelato": (
                     "Es krim khas Italia yang lembut.",
                     3.5,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Gelato_in_Italy.jpg/640px-Gelato_in_Italy.jpg",
+                    "https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -860,17 +861,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Kebab": (
                     "Daging panggang berbumbu.",
                     350,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Adana_kebap.jpg/640px-Adana_kebap.jpg",
+                    "https://images.pexels.com/photos/6419733/pexels-photo-6419733.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Baklava": (
                     "Kue lapis berisi kacang dan sirup.",
                     250,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Baklava_-_Turkish_specialties.jpg/640px-Baklava_-_Turkish_specialties.jpg",
+                    "https://images.pexels.com/photos/7437662/pexels-photo-7437662.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Pide": (
                     "Roti pipih berbentuk perahu dengan aneka isian.",
                     300,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Turkish_pide.jpg/640px-Turkish_pide.jpg",
+                    "https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -886,17 +887,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Taco": (
                     "Tortilla berisi daging, sayur, dan salsa.",
                     25,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/640px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg",
+                    "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Guacamole": (
                     "Saus alpukat.",
                     120,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Guacamole_and_chips.jpg/640px-Guacamole_and_chips.jpg",
+                    "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Mole": (
                     "Saus kental dari cabai dan rempah, sering memakai cokelat.",
                     180,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Mole_poblano.jpg/640px-Mole_poblano.jpg",
+                    "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -912,17 +913,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Bebek Peking": (
                     "Bebek panggang berkulit renyah.",
                     200,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Peking_duck_in_Beijing.jpg/640px-Peking_duck_in_Beijing.jpg",
+                    "https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Dim sum": (
                     "Aneka hidangan kecil, banyak yang dikukus.",
                     60,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Dim_sum_in_Hong_Kong.jpg/640px-Dim_sum_in_Hong_Kong.jpg",
+                    "https://images.pexels.com/photos/955137/pexels-photo-955137.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Mapo tofu": (
                     "Tahu pedas khas Sichuan.",
                     35,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mapo_doufu_01.jpg/640px-Mapo_doufu_01.jpg",
+                    "https://images.pexels.com/photos/4518843/pexels-photo-4518843.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -938,17 +939,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Fish and chips": (
                     "Ikan goreng tepung dengan kentang goreng.",
                     12,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/640px-Fish_and_chips_blackpool.jpg",
+                    "https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Sunday roast": (
                     "Daging panggang yang disantap di hari Minggu.",
                     18,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Sunday_roast.jpg/640px-Sunday_roast.jpg",
+                    "https://images.pexels.com/photos/769289/pexels-photo-769289.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Scone": (
                     "Kue kecil dengan krim dan selai.",
                     4,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Scones_with_clotted_cream_and_jam.jpg/640px-Scones_with_clotted_cream_and_jam.jpg",
+                    "https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -964,17 +965,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Bratwurst": (
                     "Sosis panggang, umumnya dari babi.",
                     4.5,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Nuremberg_bratwurst.jpg/640px-Nuremberg_bratwurst.jpg",
+                    "https://images.pexels.com/photos/929137/pexels-photo-929137.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Pretzel": (
                     "Roti berbentuk simpul dengan taburan garam.",
                     1.5,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Pretzel_01.jpg/640px-Pretzel_01.jpg",
+                    "https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Sauerkraut": (
                     "Kubis fermentasi yang asam.",
                     4,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Sauerkraut.jpg/640px-Sauerkraut.jpg",
+                    "https://images.pexels.com/photos/1435904/pexels-photo-1435904.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
@@ -990,17 +991,17 @@ elif opsi == "🏛️Budaya & Kuliner":
                 "Sushi": (
                     "Nasi bercuka dengan ikan atau isian lain.",
                     2000,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/640px-Sushi_platter.jpg",
+                    "https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Ramen": (
                     "Mi berkuah kaldu.",
                     1000,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Shoyu_ramen%2C_Tokyo%2C_2023-11-10.jpg/640px-Shoyu_ramen%2C_Tokyo%2C_2023-11-10.jpg",
+                    "https://images.pexels.com/photos/884600/pexels-photo-884600.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
                 "Tempura": (
                     "Makanan laut atau sayur goreng tepung.",
                     1500,
-                    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Tempura_01.jpg/640px-Tempura_01.jpg",
+                    "https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=800",
                 ),
             },
         },
