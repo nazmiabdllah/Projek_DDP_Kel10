@@ -741,7 +741,7 @@ elif opsi == "🌎Destinasi Wisata":
                 ,icon="😊")
 
 elif opsi == "🏛️Budaya & Kuliner":
-    st.title("🏛️Budaya & Kuliner")
+    st.title("🏛️Budaya & Kuliner",text_alignment="center")
     st.write("Kenali budaya dan makanan khas dunia.")
 
     DATA_NEGARA = {
@@ -1087,7 +1087,7 @@ elif opsi == "🏛️Budaya & Kuliner":
 elif opsi == "ℹ️Tentang Kami":
     
     # --- HEADER SECTION ---
-    st.title("🧭 Tentang Kelompok Kami")
+    st.title("🧭 Tentang Kelompok Kami",text_alignment="center")
     st.subheader("Mengenal lebih tentang wisata dunia terbaik berbagai negara.")
     st.divider()
 
